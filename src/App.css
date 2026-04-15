@@ -1,38 +1,399 @@
-.App {
-  text-align: center;
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
 }
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body {
+  @import url("https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap");
 }
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.container {
+  max-width: 1220px;
+  margin: 0px auto;
 }
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+header {
+  font-family: "Hind Siliguri", sans-serif;
+  position: sticky;
+  top: 0;
+  width: 100%;
+  background-color: white;
+  box-shadow: 2px 2px 5px #00000045;
+}
+header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 90px;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+}
+ul li a {
+  text-decoration: none;
+  color: #292830;
+}
+ul li a:focus {
+  color: #ff7235;
+}
+nav button {
+  color: #ff7235;
+  border: 1px solid #ff7235;
+  padding: 15px 18px;
+  border-radius: 8px;
+  background-color: transparent;
+  font-size: 18px;
+}
+.main-box {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 50px;
+  padding-bottom: 211px;
+}
+.main-box h1 {
+  font-family: "Hind Siliguri", sans-serif;
+  font-size: 96px;
+  width: 540px;
+  line-height: 100%;
+}
+.main-box p {
+  font-family: "Hind Siliguri", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  color: #bdbdbd;
+  padding-top: 40px;
+}
+.btns {
+  font-family: "Hind Siliguri", sans-serif;
+  display: flex;
+  grid-gap: 24px;
+  align-items: center;
+  margin-top: 100px;
+}
+.box-left button {
+  font-family: "Hind Siliguri", sans-serif;
+  width: 240px;
+  height: 65px;
+  background-color: #ff7235;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 18px 24px;
+  font-size: 24px;
+}
+.box-left a {
+  font-family: "Hind Siliguri", sans-serif;
+  text-decoration: none;
+  color: #bdbdbd;
+}
+.product .box {
+  font-family: "Hind Siliguri", sans-serif;
+  background-color: #ff7235;
+  padding-top: 87px;
+  overflow: hidden;
+}
+.product .box img {
+  width: 100%;
+  margin-bottom: -10px;
+}
+.brands {
+  font-family: "Hind Siliguri", sans-serif;
+  display: flex;
+  justify-content: space-between;
+  height: 188px;
+  align-items: center;
+}
+.feature1 {
+  font-family: "Hind Siliguri", sans-serif;
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  margin-bottom: 40px;
+}
+.feature1 .left-content {
+  width: 540px;
+  font-family: "Hind Siliguri", sans-serif;
+}
+.left-content p:first-child {
+  font-family: "Hind Siliguri", sans-serif;
+  color: #bdbdbd;
+  text-transform: uppercase;
+}
+.left-content h3 {
+  font-family: "Hind Siliguri", sans-serif;
+  font-size: 96px;
+  line-height: 100%;
+}
+.left-content .texts {
+  font-family: "Hind Siliguri", sans-serif;
+  color: #bdbdbd;
+  font-size: 24px;
+  line-height: 34px;
+  width: 540px;
+  margin: 24px 0px;
+}
+.left-content a {
+  font-family: "Hind Siliguri", sans-serif;
+  color: #ff7235;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  font-size: 20px;
+}
+.feature2 {
+  font-family: "Hind Siliguri", sans-serif;
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  margin-bottom: 40px;
+  padding-top: 100px;
+  background-color: #fffaf8;
+}
+.feature3 {
+  font-family: "Hind Siliguri", sans-serif;
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  margin-bottom: 40px;
+  padding-top: 100px;
+}
+.upper-content {
+  font-family: "Hind Siliguri", sans-serif;
+  display: flex;
+}
+.product-features {
+  margin-top: 150px;
+  padding: 80px;
+}
+.upper-content h2 {
+  font-family: "Hind Siliguri", sans-serif;
+  width: 730px;
+  font-size: 96px;
+  line-height: 100%;
+  font-weight: 700;
+}
+.upper-content p {
+  font-family: "Hind Siliguri", sans-serif;
+  width: 350px;
+  font-size: 24px;
+  line-height: 100%;
+  font-weight: 400;
+  color: #bdbdbd;
+  margin-top: 10px;
+}
+.bottom-card {
+  font-family: "Hind Siliguri", sans-serif;
+  gap: 20px;
+  margin-top: 100px;
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 40px;
+}
+.inner-card1 {
+  font-family: "Hind Siliguri", sans-serif;
+  border-radius: 8px;
   display: flex;
   flex-direction: column;
+  /* border: 2px solid black; */
+  width: 350px;
+  height: 350px;
+  /* box-shadow: 2px 2px 10px rgb(69, 69, 69); */
+}
+.inner-card2 {
+  font-family: "Hind Siliguri", sans-serif;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  /* border: 2px solid black; */
+  width: 350px;
+  height: 350px;
+  box-shadow: 2px 2px 10px rgb(201, 199, 199);
+}
+.card-content {
+  margin-top: 20px;
+  font-family: "Hind Siliguri", sans-serif;
+  /* border: 2px solid red; */
+  height: 100px;
+}
+.card-content h4 {
+  font-family: "Hind Siliguri", sans-serif;
+  margin-left: 90px;
+  width: 196px;
+  height: 30px;
+  font-size: 30px;
+  font-weight: 500;
+  line-height: 100%;
+  color: #292830;
+}
+.card-content p {
+  font-family: "Hind Siliguri", sans-serif;
+  margin-left: 70px;
+  text-align: center;
+  width: 220px;
+  height: 46px;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 100%;
+  color: #bdbdbd;
+  padding-top: 20px;
+}
+.plan-box {
+  background-color: #fffaf8;
+  padding: 40px;
+  margin: 40px;
+}
+.plan-box h1 {
+  font-family: "Hind Siliguri", sans-serif;
+  width: 1110px;
+  height: 72px;
+  font-size: 72px;
+  line-height: 100%;
+  padding: 100px;
+  margin-left: 165 0 165px;
+  font-weight: 700;
+}
+.card-box {
+  font-family: "Hind Siliguri", sans-serif;
+  display: flex;
+  justify-content: space-around;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  gap: 30px;
+}
+.innercard-box {
+  font-family: "Hind Siliguri", sans-serif;
+  display: flex;
+  flex-direction: column;
+  /* border: 2px solid black; */
+  width: 350px;
+  height: 500px;
+  margin-left: 165px 0 165px;
+  padding: 16px 8px;
+  gap: 20px;
+  border-radius: 16px;
+  background-color: white;
+}
+.innercard-box h5 {
+  font-family: "Hind Siliguri", sans-serif;
+  width: 180px;
+  height: 52px;
+  font-size: 32px;
+  line-height: 100%;
+  font-weight: 600;
+}
+.innercard-box ul li {
+  font-family: "Hind Siliguri", sans-serif;
+  list-style: none;
+  width: 200px;
+  height: 29px;
+  font-size: 18px;
+  line-height: 100%;
+  font-weight: 400;
+  margin-left: 50px;
+}
+.innercard-box p {
+  font-family: "Hind Siliguri", sans-serif;
+  width: 111px;
+  height: 39px;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 100%;
+  margin-left: 25px;
+}
+.innercard-box p span {
+  font-family: "Hind Siliguri", sans-serif;
+  width: 3px;
+  height: 39px;
+  font-weight: 300;
+  font-size: 20px;
+  line-height: 100%;
+  color: #bdbdbd;
+}
+.innercard-box .paaa {
+  font-family: "Hind Siliguri", sans-serif;
+  width: 134px;
+  height: 19px;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 100%;
+  color: #bdbdbd;
+}
+.innercard-box .btn {
+  font-family: "Hind Siliguri", sans-serif;
+  width: 136px;
+  height: 50px;
+  margin-top: 30px;
+  margin-left: 30px;
+  border-radius: 8px;
+  border: 1px solid #ff7235;
+  color: #ff7235;
+  background-color: white;
+}
+.innercard-box .btn1 {
+  font-family: "Hind Siliguri", sans-serif;
+  width: 136px;
+  height: 50px;
+  margin-top: 30px;
+  margin-left: 30px;
+  border-radius: 8px;
+  border: 1px solid #ff7235;
   color: white;
+  background-color: #ff7235;
+}
+.inform-boxess {
+  display: flex;
+  /* gap: 20px; */
+  justify-content: space-between;
+  align-items: center;
+}
+.inform-box {
+  width: 350px;
+  height: 250px;
+  border-radius: 12px;
+  border: 2px solid rgb(233, 232, 232);
+}
+.class {
+  width: 350px;
+  height: 10px;
+  background-color: #ffbe21;
+  border-radius: 12px 12px 0 0;
 }
 
-.App-link {
-  color: #61dafb;
+.inform-cards h1 {
+  text-align: center;
+  width: 920px;
+  height: 192px;
+  font-weight: 700;
+  font-size: 96px;
+  line-height: 100%;
+  font-family: "Hind Siliguri", sans-serif;
+}
+.inform-card p {
+  width: 293px;
+  height: 145px;
+  font-size: 18px;
+  line-height: 100%;
+  margin-top: 15px;
+  font-family: "Hind Siliguri", sans-serif;
+  letter-spacing: 2px;
+}
+.inform-img img {
+  display: flex;
+  width: 30px;
+  height: 30px;
+  margin-left: 28px;
+}
+.inform-img p {
+  width: 186px;
+  height: 26px;
+  font-size: 16px;
+  line-height: 100%;
+  font-family: "Hind Siliguri", sans-serif;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.inform-img span {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+  font-family: "Hind Siliguri", sans-serif;
+  color: rgb(130, 130, 130);
 }
